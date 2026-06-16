@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- <link rel="stylesheet" href="./css/fancybox.css"> -->
+    <link rel="stylesheet" href="./css/owl.carousel.min.css">
+    <link rel="stylesheet" href="./css/sweetalert2.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header">
+        <div class="login-wrap">
+            <div class="container-fluid">
+                <div class="mb-menu">
+                    <a class="mb-open mb_open" href="javascript:;">
+                        <svg width="17" height="15">
+                            <use href='#mb-menu'></use>
+                        </svg>
+                    </a>
+                </div>
+                <div class="logo">
+                    <img src="./img/logo/Logo-VIX.svg" alt="logo">
+                </div>
+                <div class="menu">
+                    <ul class="lv1">
+                        <li><a class="link" href="#">Giới thiệu</a></li>
+                        <li><a class="link" href="#">Sản phẩm dịch vụ</a>
+                            <svg width="12" height="6">
+                                <use href='#nav-down'></use>
+                            </svg>
+                            <ul class="lv2">
+                                <li><a class="link" href="#">Tư vấn tài chính doanh nghiệp</a></li>
+                                <li><a class="link" href="#">Sản phẩm dịch vụ tài chính</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="link" href="#">Tin tức</a>
+                            <svg width="12" height="6">
+                                <use href='#nav-down'></use>
+                            </svg>
+                            <ul class="lv2">
+                                <li><a class="link" href="#">Tin từ Wix</a></li>
+                                <li><a class="link" href="#">Đấu giá</a></li>
+                                <li><a class="link" href="#">Thực hiện quyền</a></li>
+                                <li><a class="link" href="#">Tin tức khác</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="link" href="#">Quan hệ cổ đông</a>
+                            <svg width="12" height="6">
+                                <use href='#nav-down'></use>
+                            </svg>
+                        </li>
+                        <li><a class="link" href="#">Hỗ trợ</a>
+                            <svg width="12" height="6">
+                                <use href='#nav-down'></use>
+                            </svg>
+                        </li>
+                        <li><a class="link" href="#">Liên hệ/tuyển dụng</a>
+                            <svg width="12" height="6">
+                                <use href='#nav-down'></use>
+                            </svg>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tool">
+                    <div class="tool-item">
+                        <a class="tool-type1" href="#">
+                            <img src="./img/icon/ic-chatbot.svg" alt="chat">
+                        </a>
+                    </div>
+                    <div class="tool-item">
+                        <a class="tool-type1" href="#">
+                            <img src="./img/icon/en.svg" alt="lang">
+                        </a>
+                    </div>
+                    <div class="tool-item">
+                        <a class="tool-type1 search_btn" href="javascript:;">
+                            <svg class="icon-search" width="16" height="16">
+                                <use href='#search'></use>
+                            </svg>
+                            <svg class="icon-close" width="16" height="16">
+                                <use href='#btn-close'></use>
+                            </svg>
+                        </a>
+                        <div class="search-box search_box">
+                            <form action="">
+                                <input type="text" placeholder="Tìm kiếm...">
+                                <button type="submit">
+                                    <svg width="16" height="16">
+                                        <use href='#search'></use>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="tool-item mb-none">
+                        <a class="tool-phone" href="#">
+                            <svg width="16" height="16">
+                                <use href='#phone'></use>
+                            </svg>
+                            <div class="text">(024) 4456 8888</div>
+                        </a>
+                    </div>
+                    <div class="tool-item mb-none">
+                        <a class="tool-openacc" href="#">
+                            Mở tài khoản
+                        </a>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        <div class="mbmenu-box mbmenu_box">
+            <ul class="mb-lv1">
+                <li><a class="link" href="#">Giới thiệu</a></li>
+                <li class="has-child"><a class="link" href="#">Sản phẩm dịch vụ</a>
+                    <ul class="mb-lv2">
+                        <li><a class="link" href="#">Tư vấn tài chính doanh nghiệp</a></li>
+                        <li><a class="link" href="#">Sản phẩm dịch vụ tài chính</a></li>
+                    </ul>
+                </li>
+                <li class="has-child"><a class="link" href="#">Tin tức</a>
+                    <ul class="mb-lv2">
+                        <li><a class="link" href="#">Tin từ Wix</a></li>
+                        <li><a class="link" href="#">Đấu giá</a></li>
+                        <li><a class="link" href="#">Thực hiện quyền</a></li>
+                        <li><a class="link" href="#">Tin tức khác</a></li>
+                    </ul>
+                </li>
+                <li><a class="link" href="#">Quan hệ cổ đông</a></li>
+                <li><a class="link" href="#">Hỗ trợ</a></li>
+                <li><a class="link" href="#">Liên hệ</a></li>
+            </ul>
+            <a class="mbtool-btn" href="#">Mở tài khoản</a>
+            <a class="mbtool-btn" href="#">(024) 4456 8888</a>
+        </div>
+    </div>
+
+    <div class="page-banner">
+        <div class="wrap">
+            <div class="container-fluid">
+                <div class="page-text">
+                    <h1 class="title">Giới thiệu</h1>
+                    <div class="breadcrumb-box">
+                        <ol itemscope="" itemtype="http://schema.org/BreadcrumbList">
+                            <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem"
+                                class="breadcrum-item-1"><a itemprop="item" href=""><span itemprop="name">Trang
+                                        chủ</span></a>
+                                <meta itemprop="position" content="1">
+                            </li>
+                            <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem"
+                                class="breadcrum-item-2"><a itemprop="item" href=""><span itemprop="name">Giới
+                                        thiệu</span></a>
+                                <meta itemprop="position" content="2">
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-intro">
+        <div class="wrap">
+            <div class="container-fluid">
+                <div class="intro-in">
+                    <h2 class="tite">Công ty Cổ phần Chứng khoán VIX</h2>
+                    <div class="des">Lựa chọn thành công</div>
+                    <div class="content">Công ty Cổ phần Chứng khoán VIX (VIX – HOSE) được thành lập vào ngày 10 tháng
+                        12 năm 2007, tiền thân là Công ty Cổ phần Chứng khoán Vincom. Với việc tập trung ứng dụng khoa
+                        học công nghệ, trí tuệ nhân tạo Công ty Cổ phần Chứng khoán VIX luôn hướng tới mục tiêu cung cấp
+                        sản phẩm đa dạng, dịch vụ chuyên nghiệp và chất lượng đem lại sự uy tín, an toàn và hiệu quả
+                        nhất, đóng góp vào sự phát triển chung của thị trường chứng khoán Việt Nam.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-timeline">
+        <div class="wrap">
+            <div class="container-fluid">
+                <h2 class="title">Lịch sử phát triển</h2>
+                <div class="page-boxx">
+                    <div class="owl-carousel owl-theme product-img-owl">
+                        <div class="product-slide-img-item">
+                            <p>– Đổi tên thành Công ty Cổ phần Chứng khoán Xuân Thành<br>
+                                – Thành lập chi nhánh TP.Hồ Chí Minh<br>
+                                – Thay đổi hệ thống phần mềm giao dịch chứng khoán</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Đổi tên thành Công ty Cổ phần Chứng khoán Xuân Thành<br>
+                                – Thay đổi hệ thống phần mềm giao dịch chứng khoán</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Tăng vốn điều lệ lên 736 tỷ đồng<br>
+                                – Doanh thu: 389,9 tỷ đồng<br>
+                                – Lợi nhuận trước thuế: 95,7 tỷ đồng</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Đổi tên thành Công ty Cổ phần Chứng khoán VIX<br>
+                                – Top 5 các CTCK có EPS cao nhất thị trường<br>
+                                – Tăng vốn điều lệ lên 1.277 tỷ đồng</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Chuyển niêm yết từ sàn HNX sang niêm yết tại sàn HOSE<br>
+                                – Tăng vốn điều lệ lên 2.746 tỷ đồng<br>
+                                – Doanh thu: 1.574 tỷ đồng<br>
+                                – Lợi nhuận trước thuế: 907,2 tỷ đồng</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Thành viên giao dịch Trái phiếu doanh nghiệp riêng lẻ của Sở giao dịch Chứng khoán Việt
+                                Nam<br>
+                                – Ký hợp đồng hợp tác kinh doanh với Datx Việt Nam<br>
+                                – Tăng vốn điều lệ lên 6.694 tỷ đồng</p>
+                        </div>
+                        <div class="product-slide-img-item">
+                            <p>– Top 1 công ty chứng khoán có lợi nhuận lũy kế đến hết tháng 09/2025 lớn nhất<br>
+                                – Top 3 trên thị trường xét về quy mô vốn điều lệ tính đến ngày 30/09/2025: 15.314 tỷ
+                                đồng<br>
+                                – Top 4 công ty chứng khoán có quy mô Vốn chủ sở hữu lớn nhất Việt Nam<br>
+                                – Top 5 công ty chứng khoán có quy mô Tài sản lớn nhất tại Việt Nam</p>
+                        </div>
+                    </div>
+                    <div class="product-dots">
+                        <div class="dots-item">
+                            <p>2020</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2021</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2022</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2023</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2024</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2025</p>
+                        </div>
+                        <div class="dots-item">
+                            <p>2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tnsm">
+        <div class="wrap">
+            <div class="container-fluid">
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="wrap">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="flogo">
+                            <img src="./img/logo/logo_ft.svg" alt="logo">
+                            <p>Lựa chọn thành công</p>
+                        </div>
+                        <div class="ftext">
+                            <p>Giấy phép website: <br>
+                                Số 94/GP-TTĐT ngày 11/09/2008
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <h3 class="ftitle">Công ty Cổ phần Chứng khoán VIX</h3>
+                        <div class="ftext ftext2">
+                            <p>
+                                <svg class="ficon" width="14" height="20">
+                                    <use href='#fmap'></use>
+                                </svg>
+                                Địa chỉ: Tầng 22, số 52 Phố Lê Đại Hành, Phường Hai Bà Trưng, Thành phố Hà Nội.
+                                <a class="flink" href="#">Xem bản đồ
+                                    <svg width='18' height='18'>
+                                        <use href='#to-more'></use>
+                                    </svg>
+                                </a>
+                            </p>
+                            <p>
+                                <svg class="ficon" width="20" height="22">
+                                    <use href='#fphone'></use>
+                                </svg>
+                                Điện thoại: <a href="#">(024) 4456 8888</a>
+                                <br>
+                                Fax: <a href="#">(024) 3978 5379</a>
+                            </p>
+                            <p>
+                                <svg class="ficon" width="22" height="19">
+                                    <use href='#fmail'></use>
+                                </svg>
+                                Email: <a href="#">support@vixs.vn</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <h3 class="ftitle">Truy cập nhanh</h3>
+                        <div class="fmenu">
+                            <ul>
+                                <li><a class="link" href="#">Về chúng tôi</a></li>
+                                <li><a class="link" href="#">Quan hệ cổ đông</a></li>
+                                <li><a class="link" href="#">Tuyển dụng</a></li>
+                            </ul>
+                        </div>
+                        <h3 class="ftitle">Điều khoản & Quy định</h3>
+                        <div class="fmenu">
+                            <ul>
+                                <li><a class="link" href="#">Công bố rủi ro</a></li>
+                                <li><a class="link" href="#">Quy định bảo vệ dữ liệu cá nhân</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-2">
+                        <h3 class="ftitle">Hỗ trợ giao dịch</h3>
+                        <div class="fmenu">
+                            <ul>
+                                <li><a class="link" href="#">Mở tài khoản</a></li>
+                                <li><a class="link" href="#">Biểu phí giao dịch</a></li>
+                                <li><a class="link" href="#">Thực hiện giao dịch</a></li>
+                                <li><a class="link" href="#">Quy định giao dịch</a></li>
+                                <li><a class="link" href="#">Biểu phí giao dịch</a></li>
+                                <li><a class="link" href="#">Biểu phí giao dịch</a></li>
+                                <li><a class="link" href="#">Thực hiện giao dịch</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>©2024 Bản quyền thuộc Công ty CP Chứng khoán VIX</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed-top to_top">
+        <a class="link" href="#">
+            <svg width="15" height="9">
+                <use href='#totop'></use>
+            </svg>
+        </a>
+    </div>
+
+    <!-- svg   -->
+    <div class="svg-div">
+        <svg id="nav-down" width="12" height="6" viewBox="0 0 12 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M11 1L6 5L1 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+        <svg id="search" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M15.8205 14.8238L11.9662 10.9889C12.9338 9.78046 13.466 8.28197 13.466 6.73515C13.466 3.01309 10.4342 0 6.72498 0C3.01579 0 6.40393e-05 3.01309 6.40393e-05 6.71903C-0.0160629 10.4572 3.01579 13.4703 6.74111 13.4703C8.30542 13.4703 9.77296 12.9386 10.9986 11.9557L14.8368 15.7905C14.9658 15.9194 15.1432 16 15.3206 16C15.4819 16 15.6593 15.9355 15.7722 15.8066C15.9012 15.6939 15.9818 15.5488 15.9979 15.3555V15.3233C16.0141 15.1299 15.9334 14.9527 15.8205 14.8238ZM12.1114 6.75126C12.1114 9.6999 9.69233 12.1168 6.72498 12.1168C3.77376 12.1168 1.35472 9.6999 1.35472 6.73515C1.35472 3.78651 3.77376 1.36959 6.74111 1.36959C9.69233 1.36959 12.1114 3.78651 12.1114 6.75126Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="phone" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M3.22222 6.92889C4.50222 9.44444 6.56 11.5022 9.08 12.7822L11.0356 10.8222C11.28 10.5778 11.6311 10.5067 11.9378 10.6044C12.9333 10.9333 14.0044 11.1111 15.1111 11.1111C15.6044 11.1111 16 11.5067 16 12V15.1111C16 15.6044 15.6044 16 15.1111 16C6.76444 16 0 9.23556 0 0.888889C0 0.395556 0.4 0 0.888889 0H4C4.49333 0 4.88889 0.395556 4.88889 0.888889C4.88889 1.99556 5.06667 3.06667 5.39556 4.06222C5.49333 4.36889 5.42222 4.72 5.17778 4.96444L3.22222 6.92889V6.92889Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="lich" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M15.8028 9.67841V8.09813C15.8028 7.4352 15.8028 6.84599 15.7926 6.32031H0.0101929C8.97768e-08 6.84599 0 7.4352 0 8.09813V9.67841C0 12.6582 9.4192e-08 14.1482 0.925704 15.0738C1.85142 15.9995 3.34131 15.9995 6.32112 15.9995H9.48168C12.4615 15.9995 13.9514 15.9995 14.8771 15.0738C15.8028 14.1482 15.8028 12.6582 15.8028 9.67841Z"
+                fill="currentColor" />
+            <path
+                d="M4.54318 0.592605C4.54318 0.265321 4.27786 0 3.95057 0C3.62329 0 3.35797 0.265321 3.35797 0.592605V1.84044C2.2207 1.93151 1.47409 2.155 0.925578 2.70352C0.377063 3.25203 0.153564 3.99864 0.0625 5.13591H15.74C15.649 3.99864 15.4255 3.25203 14.8769 2.70352C14.3284 2.155 13.5818 1.93151 12.4446 1.84044V0.592605C12.4446 0.265321 12.1793 0 11.852 0C11.5247 0 11.2594 0.265321 11.2594 0.592605V1.78801C10.7337 1.77781 10.1445 1.77782 9.48155 1.77782H6.32099C5.65804 1.77782 5.06884 1.77781 4.54318 1.78801V0.592605Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="to-more" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.6138 0.835938L16.8359 8.83592M16.8359 8.83592L10.6138 16.8359M16.8359 8.83592H0.835938"
+                stroke="currentColor" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <svg id="fmap" width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M7 0C3.135 0 0 3.135 0 7C0 12.25 7 20 7 20C7 20 14 12.25 14 7C14 3.135 10.865 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="fphone" width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M2.8875 14.2903C3.01909 14.1029 3.19359 13.9435 3.39916 13.8227C3.60473 13.7019 3.83656 13.6226 4.07893 13.5901C4.3213 13.5577 4.56852 13.5729 4.80384 13.6347C5.03915 13.6965 5.25705 13.8035 5.44274 13.9483C6.15451 14.4064 6.80933 14.8645 7.48551 15.3354C7.51859 15.3657 7.55795 15.3897 7.60132 15.406C7.64469 15.4224 7.69121 15.4308 7.73819 15.4308C7.78517 15.4308 7.83168 15.4224 7.87505 15.406C7.91842 15.3897 7.95778 15.3657 7.99086 15.3354C8.33963 15.0967 8.70263 14.8903 9.07275 14.6322C10.6147 13.4071 11.923 11.9597 12.9448 10.3483C13.4887 9.55948 13.9035 8.70324 14.1761 7.80639C14.2066 7.73109 14.2069 7.64848 14.177 7.573C14.147 7.49752 14.0888 7.43398 14.0124 7.39349C13.3006 6.94832 12.6601 6.49026 11.991 6.0322C11.775 5.91301 11.5907 5.75201 11.4514 5.56072C11.312 5.36942 11.2211 5.15257 11.185 4.92569C11.149 4.69881 11.1687 4.4675 11.2428 4.24835C11.317 4.02919 11.4436 3.82759 11.6138 3.658C12.0052 3.17413 12.4109 2.68381 12.8095 2.19994C13.2081 1.71607 13.5996 1.21284 14.0409 0.709615C14.1746 0.523457 14.3505 0.365294 14.557 0.245689C14.7635 0.126085 14.9957 0.0477908 15.2383 0.0160371C15.4808 -0.0157166 15.728 -0.000199329 15.9634 0.0615526C16.1988 0.123304 16.4169 0.22987 16.6032 0.374131C17.2937 0.825744 17.9627 1.29026 18.6531 1.74832C19.2746 2.14296 19.7052 2.73879 19.856 3.41284C20.0826 4.51733 20.0413 5.6533 19.735 6.74187C19.1714 8.99211 18.1842 11.1375 16.8168 13.0838C15.0306 15.735 12.6373 18.0077 9.79875 19.7483C8.5453 20.578 7.11906 21.1685 5.60645 21.4838C5.10468 21.6029 4.57879 21.6118 4.07247 21.5097C3.56616 21.4076 3.09403 21.1974 2.69532 20.8967C2.09744 20.4515 1.44261 20.0515 0.816256 19.6064C0.603812 19.4879 0.422442 19.3288 0.284792 19.1402C0.147142 18.9516 0.0565229 18.7381 0.0192534 18.5145C-0.0180162 18.291 -0.00103982 18.0627 0.0689994 17.8457C0.139039 17.6287 0.260455 17.4281 0.424784 17.258L2.8875 14.2903Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="fmail" width="22" height="19" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M11 11.7702L8.72024 9.60099L0.766556 18.9463H21.0313L13.2241 9.58522L11 11.7702ZM14.3619 8.59333L21.9257 17.6199C21.9691 17.4447 22 17.2632 22 17.0714V1.46931L14.3619 8.59333ZM0 1.43302V17.0714C0 17.2632 0.0309387 17.4447 0.0742512 17.6199L7.66356 8.62251L0 1.43302ZM21.3125 0H0.6875L11 9.48422L21.3125 0Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="btn-close" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 1L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            <path d="M1 15L15 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+        <svg id="mb-menu" width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_1539_23)">
+                <path
+                    d="M16.3462 1.8315H0.653846C0.480436 1.8315 0.314127 1.73502 0.191507 1.56328C0.0688874 1.39155 0 1.15862 0 0.91575C0 0.672878 0.0688874 0.439954 0.191507 0.268217C0.314127 0.0964808 0.480436 0 0.653846 0H16.3462C16.5196 0 16.6858 0.0964808 16.8085 0.268217C16.9311 0.439954 17 0.672878 17 0.91575C17 1.15862 16.9311 1.39155 16.8085 1.56328C16.6858 1.73502 16.5196 1.8315 16.3462 1.8315Z"
+                    fill="currentColor" />
+                <path
+                    d="M16.3462 8.24166H0.653846C0.480436 8.24166 0.314127 8.14518 0.191507 7.97344C0.0688874 7.80171 0 7.56878 0 7.32591C0 7.08304 0.0688874 6.85011 0.191507 6.67837C0.314127 6.50664 0.480436 6.41016 0.653846 6.41016H16.3462C16.5196 6.41016 16.6858 6.50664 16.8085 6.67837C16.9311 6.85011 17 7.08304 17 7.32591C17 7.56878 16.9311 7.80171 16.8085 7.97344C16.6858 8.14518 16.5196 8.24166 16.3462 8.24166Z"
+                    fill="currentColor" />
+                <path
+                    d="M16.3462 14.6518H0.653846C0.480436 14.6518 0.314127 14.5554 0.191507 14.3836C0.0688874 14.2119 0 13.979 0 13.7361C0 13.4932 0.0688874 13.2603 0.191507 13.0886C0.314127 12.9168 0.480436 12.8203 0.653846 12.8203H16.3462C16.5196 12.8203 16.6858 12.9168 16.8085 13.0886C16.9311 13.2603 17 13.4932 17 13.7361C17 13.979 16.9311 14.2119 16.8085 14.3836C16.6858 14.5554 16.5196 14.6518 16.3462 14.6518Z"
+                    fill="currentColor" />
+            </g>
+            <defs>
+                <clipPath id="clip0_1539_23">
+                    <rect width="17" height="15" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="totop" width="15" height="9" viewBox="0 0 15 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M7.66981 2.71565L12.8196 7.34375L13.4961 6.73584L8.34621 2.10774L7.49609 1.34375L1.49609 6.73584L2.17254 7.34375L7.32237 2.71565L7.49609 2.55958L7.66981 2.71565Z"
+                fill="white" stroke="white" stroke-width="2" />
+        </svg>
+    </div>
+    <!-- svg end  -->
+
+    <script src="./js/jquery-3.6.1.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./js/lazyload.js"></script>
+    <script src="./js/sweetalert2.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
